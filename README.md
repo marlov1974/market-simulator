@@ -18,6 +18,8 @@ That keeps the first migration mechanical and testable. A later package can rena
 
 ## Layout
 
+Tracked repository paths are listed in [REPOSITORY_FILES.md](REPOSITORY_FILES.md) for GitHub/chat review flows that cannot enumerate files directly.
+
 ```text
 src/           migrated source code with preserved import paths
 tests/         migrated tests and smoke coverage
